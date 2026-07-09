@@ -1,0 +1,29 @@
+<html>
+<head>
+    <title>Hello World HTA</title>
+
+    <HTA:APPLICATION
+        ID="HelloWorld"
+        APPLICATIONNAME="Hello World"
+        BORDER="thin"
+        CAPTION="yes"
+        SHOWINTASKBAR="yes"
+        SINGLEINSTANCE="yes"
+        SYSMENU="yes"
+        WINDOWSTATE="normal"
+    />
+
+    <script language="VBScript">
+        Sub Window_OnLoad
+            MsgBox "Hello, World!", vbInformation, "HTA Example"
+        End Sub
+    </script>
+</head>
+
+<body>
+    <h1>Hello World!</h1>
+    <p>This is my first HTA application.</p>
+
+    <input type="button" value="Click Me" onclick="MsgBox 'Button clicked!'">
+</body>
+</html>
